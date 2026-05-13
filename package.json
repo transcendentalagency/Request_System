@@ -1,0 +1,23 @@
+{
+  "name": "hr_manager",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server": "cd server/ && pnpm dev",
+    "client": "cd client/ && pnpm dev",
+    "dev": "concurrently \"pnpm client\" \"cd server/ && pnpm dev\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.23.0",
+  "dependencies": {
+    "@dotenvx/dotenvx": "^1.65.0",
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mysql2": "^3.22.3"
+  }
+}
