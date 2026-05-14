@@ -7,7 +7,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "server": "cd server/ && npm run dev",
     "client": "cd client/ && npm run dev",
-    "dev": "concurrently \"pnpm client\" \"cd server/ && npm run dev\""
+    "dev": "concurrently \"npm run client\" \"cd server/ && npm run dev\""
   },
   "keywords": [],
   "author": "",
